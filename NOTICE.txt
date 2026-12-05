@@ -1,0 +1,15 @@
+Grok Phone offline wake word (v0.9.0)
+
+hey_jarvis_v0.1.tflite
+  From openWakeWord v0.5.1 by David Scripka (https://github.com/dscripka/openWakeWord).
+  Licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+  (https://creativecommons.org/licenses/by-nc-sa/4.0/). Used unmodified, non-commercially.
+
+embedding_model.tflite
+  Google speech_embedding (https://tfhub.dev/google/speech_embedding/1), Apache-2.0, as re-implemented
+  and distributed by openWakeWord v0.5.1.
+
+oww_mel.bin
+  Hann window and mel filterbank extracted from openWakeWord's melspectrogram.onnx (Apache-2.0 code).
+
+LiteRT / TensorFlow Lite runtime (com.google.ai.edge.litert:litert:1.4.2): Apache-2.0.
